@@ -1,17 +1,25 @@
-# to_do_afternoon
+# DSTP To-Do
 
-A new Flutter project.
+A dark-themed to-do app made with Flutter. Add tasks with a date and time and keep track of what's done.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Add tasks with a title, an optional description, and a date and time
+- Edit or delete tasks
+- Mark tasks as done
+- Tasks are saved on your phone, so they stay after you close the app
+- Login and profile screens
 
-A few resources to get you started if this is your first Flutter project:
+## Built With
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Flutter
+- Dart
+- shared_preferences
+- google_fonts
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run the Project
+
+    git clone https://github.com/ubaid-baig/DSTP_ToDo.git
+    cd DSTP_ToDo
+    flutter pub get
+    flutter run
