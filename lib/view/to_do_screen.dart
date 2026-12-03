@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'package:to_do_afternoon/constants/app_assets.dart';
 import 'package:to_do_afternoon/constants/app_colors.dart';
 import 'package:to_do_afternoon/model/to_do_model.dart';
 
@@ -90,6 +91,7 @@ class _ToDoScreenState extends State<ToDoScreen> {
                   backgroundColor: AppColors.appbarColor,
                   child: CircleAvatar(
                     radius: 18,
+                    backgroundImage: AssetImage(AppAssets.taskPic),
                   ),
                 ),
 
